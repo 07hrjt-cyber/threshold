@@ -393,6 +393,18 @@
         {
           "date": "2026-11-27",
           "value": 7.3
+        },
+        {
+          "date": "2026-11-30",
+          "value": 7.8
+        },
+        {
+          "date": "2026-12-01",
+          "value": 7.2
+        },
+        {
+          "date": "2026-12-02",
+          "value": 8.2
         }
       ]
     },
@@ -789,6 +801,18 @@
         {
           "date": "2026-11-27",
           "value": 66
+        },
+        {
+          "date": "2026-11-30",
+          "value": 90
+        },
+        {
+          "date": "2026-12-01",
+          "value": 59
+        },
+        {
+          "date": "2026-12-02",
+          "value": 81
         }
       ]
     },
@@ -1193,6 +1217,22 @@
         {
           "date": "2026-11-27",
           "value": 79
+        },
+        {
+          "date": "2026-11-30",
+          "value": 95
+        },
+        {
+          "date": "2026-12-01",
+          "value": 77
+        },
+        {
+          "date": "2026-12-02",
+          "value": 90
+        },
+        {
+          "date": "2026-12-03",
+          "value": 19
         }
       ]
     },
@@ -1597,6 +1637,18 @@
         {
           "date": "2026-11-27",
           "value": 50
+        },
+        {
+          "date": "2026-11-30",
+          "value": 75
+        },
+        {
+          "date": "2026-12-01",
+          "value": 50
+        },
+        {
+          "date": "2026-12-02",
+          "value": 55
         }
       ]
     }
@@ -3886,6 +3938,84 @@
         "completedTSS": 103.30307006835938,
         "hrAvg": 156.0,
         "hrMax": 188.0,
+        "autoCalc": false,
+        "description": "",
+        "notes": "",
+        "comments": "",
+        "tags": "garmin-sync",
+        "equipment": ""
+      }
+    ],
+    "2026-12-02": [
+      {
+        "id": "garmin-25274336605",
+        "sport": "run",
+        "title": "Norwich Running",
+        "duration": "0:24:31",
+        "plannedDuration": "0:24:31",
+        "completedDuration": "0:24:31",
+        "plannedDistance": 5.28,
+        "completedDistance": 5.28,
+        "plannedPace": "4:39",
+        "completedPace": "4:39",
+        "plannedCalories": 376.0,
+        "completedCalories": 376.0,
+        "plannedTSS": 64.95538330078125,
+        "completedTSS": 64.95538330078125,
+        "hrAvg": 146.0,
+        "hrMax": 158.0,
+        "autoCalc": false,
+        "description": "",
+        "notes": "",
+        "comments": "",
+        "tags": "garmin-sync",
+        "equipment": ""
+      }
+    ],
+    "2026-12-01": [
+      {
+        "id": "garmin-25274171732",
+        "sport": "swim",
+        "title": "Pool Swim",
+        "duration": "0:45:53",
+        "plannedDuration": "0:45:53",
+        "completedDuration": "0:45:53",
+        "plannedDistance": 2.0,
+        "completedDistance": 2.0,
+        "plannedPace": "2:18",
+        "completedPace": "2:18",
+        "plannedCalories": 557.0,
+        "completedCalories": 557.0,
+        "plannedTSS": 81.42010498046875,
+        "completedTSS": 81.42010498046875,
+        "hrAvg": 133.0,
+        "hrMax": 162.0,
+        "autoCalc": false,
+        "description": "",
+        "notes": "",
+        "comments": "",
+        "tags": "garmin-sync",
+        "equipment": ""
+      }
+    ],
+    "2026-11-30": [
+      {
+        "id": "garmin-25274171249",
+        "sport": "run",
+        "title": "Treadmill Running",
+        "duration": "0:27:08",
+        "plannedDuration": "0:27:08",
+        "completedDuration": "0:27:08",
+        "plannedDistance": 5.0,
+        "completedDistance": 5.0,
+        "plannedPace": "5:26",
+        "completedPace": "5:26",
+        "plannedCalories": 378.0,
+        "completedCalories": 378.0,
+        "plannedTSS": 49.52191162109375,
+        "completedTSS": 49.52191162109375,
+        "hrAvg": 143.0,
+        "hrMax": 152.0,
         "autoCalc": false,
         "description": "",
         "notes": "",
