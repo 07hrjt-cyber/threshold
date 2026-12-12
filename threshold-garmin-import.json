@@ -441,6 +441,10 @@
         {
           "date": "2026-12-11",
           "value": 7.3
+        },
+        {
+          "date": "2026-12-12",
+          "value": 7.5
         }
       ]
     },
@@ -885,6 +889,10 @@
         {
           "date": "2026-12-11",
           "value": 75
+        },
+        {
+          "date": "2026-12-12",
+          "value": 65
         }
       ]
     },
@@ -1337,6 +1345,10 @@
         {
           "date": "2026-12-11",
           "value": 96
+        },
+        {
+          "date": "2026-12-12",
+          "value": 95
         }
       ]
     },
@@ -1789,6 +1801,10 @@
         {
           "date": "2026-12-11",
           "value": 60
+        },
+        {
+          "date": "2026-12-12",
+          "value": 57
         }
       ]
     }
@@ -4336,6 +4352,56 @@
         "completedTSS": 78.48289489746094,
         "hrAvg": 131.0,
         "hrMax": 167.0,
+        "autoCalc": false,
+        "description": "",
+        "notes": "",
+        "comments": "",
+        "tags": "garmin-sync",
+        "equipment": ""
+      }
+    ],
+    "2026-12-12": [
+      {
+        "id": "garmin-25371565417",
+        "sport": "swim",
+        "title": "Pool Swim",
+        "duration": "0:55:36",
+        "plannedDuration": "0:55:36",
+        "completedDuration": "0:55:36",
+        "plannedDistance": 2.0,
+        "completedDistance": 2.0,
+        "plannedPace": "2:47",
+        "completedPace": "2:47",
+        "plannedCalories": 439.0,
+        "completedCalories": 439.0,
+        "plannedTSS": 16.393524169921875,
+        "completedTSS": 16.393524169921875,
+        "hrAvg": 110.0,
+        "hrMax": 139.0,
+        "autoCalc": false,
+        "description": "",
+        "notes": "",
+        "comments": "",
+        "tags": "garmin-sync",
+        "equipment": ""
+      },
+      {
+        "id": "garmin-25369622410",
+        "sport": "run",
+        "title": "Norwich Running",
+        "duration": "0:37:51",
+        "plannedDuration": "0:37:51",
+        "completedDuration": "0:37:51",
+        "plannedDistance": 7.51,
+        "completedDistance": 7.51,
+        "plannedPace": "5:02",
+        "completedPace": "5:02",
+        "plannedCalories": 490.0,
+        "completedCalories": 490.0,
+        "plannedTSS": 47.50868225097656,
+        "completedTSS": 47.50868225097656,
+        "hrAvg": 124.0,
+        "hrMax": 157.0,
         "autoCalc": false,
         "description": "",
         "notes": "",
