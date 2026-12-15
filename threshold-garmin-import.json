@@ -449,6 +449,10 @@
         {
           "date": "2026-12-13",
           "value": 7.8
+        },
+        {
+          "date": "2026-12-14",
+          "value": 7.5
         }
       ]
     },
@@ -901,6 +905,10 @@
         {
           "date": "2026-12-13",
           "value": 74
+        },
+        {
+          "date": "2026-12-14",
+          "value": 81
         }
       ]
     },
@@ -1361,6 +1369,10 @@
         {
           "date": "2026-12-13",
           "value": 56
+        },
+        {
+          "date": "2026-12-14",
+          "value": 95
         }
       ]
     },
@@ -1821,6 +1833,10 @@
         {
           "date": "2026-12-13",
           "value": 58
+        },
+        {
+          "date": "2026-12-14",
+          "value": 30
         }
       ]
     }
@@ -4418,6 +4434,32 @@
         "completedTSS": 47.50868225097656,
         "hrAvg": 124.0,
         "hrMax": 157.0,
+        "autoCalc": false,
+        "description": "",
+        "notes": "",
+        "comments": "",
+        "tags": "garmin-sync",
+        "equipment": ""
+      }
+    ],
+    "2026-12-14": [
+      {
+        "id": "garmin-25392283843",
+        "sport": "swim",
+        "title": "Pool Swim",
+        "duration": "1:21:37",
+        "plannedDuration": "1:21:37",
+        "completedDuration": "1:21:37",
+        "plannedDistance": 4.0,
+        "completedDistance": 4.0,
+        "plannedPace": "2:02",
+        "completedPace": "2:02",
+        "plannedCalories": 1117.0,
+        "completedCalories": 1117.0,
+        "plannedTSS": 186.99932861328125,
+        "completedTSS": 186.99932861328125,
+        "hrAvg": 145.0,
+        "hrMax": 177.0,
         "autoCalc": false,
         "description": "",
         "notes": "",
