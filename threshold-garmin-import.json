@@ -469,6 +469,10 @@
         {
           "date": "2026-12-18",
           "value": 7.9
+        },
+        {
+          "date": "2026-12-19",
+          "value": 6.5
         }
       ]
     },
@@ -941,6 +945,10 @@
         {
           "date": "2026-12-18",
           "value": 83
+        },
+        {
+          "date": "2026-12-19",
+          "value": 78
         }
       ]
     },
@@ -1421,6 +1429,10 @@
         {
           "date": "2026-12-18",
           "value": 78
+        },
+        {
+          "date": "2026-12-19",
+          "value": 91
         }
       ]
     },
@@ -1900,7 +1912,11 @@
         },
         {
           "date": "2026-12-18",
-          "value": 62
+          "value": 50
+        },
+        {
+          "date": "2026-12-19",
+          "value": 45
         }
       ]
     }
@@ -4574,6 +4590,58 @@
         "completedTSS": 96.61781311035156,
         "hrAvg": 150.0,
         "hrMax": 165.0,
+        "autoCalc": false,
+        "description": "",
+        "notes": "",
+        "comments": "",
+        "tags": "garmin-sync",
+        "equipment": ""
+      }
+    ],
+    "2026-12-19": [
+      {
+        "id": "garmin-25441351433",
+        "sport": "run",
+        "title": "East Hertfordshire Running",
+        "duration": "0:40:19",
+        "plannedDuration": "0:40:19",
+        "completedDuration": "0:40:19",
+        "plannedDistance": 8.01,
+        "completedDistance": 8.01,
+        "plannedPace": "5:02",
+        "completedPace": "5:02",
+        "plannedCalories": 618.0,
+        "completedCalories": 618.0,
+        "plannedTSS": 85.87446594238281,
+        "completedTSS": 85.87446594238281,
+        "hrAvg": 149.0,
+        "hrMax": 172.0,
+        "autoCalc": false,
+        "description": "",
+        "notes": "",
+        "comments": "",
+        "tags": "garmin-sync",
+        "equipment": ""
+      }
+    ],
+    "2026-12-18": [
+      {
+        "id": "garmin-25434770848",
+        "sport": "run",
+        "title": "East Hertfordshire Running",
+        "duration": "0:28:45",
+        "plannedDuration": "0:28:45",
+        "completedDuration": "0:28:45",
+        "plannedDistance": 6.0,
+        "completedDistance": 6.0,
+        "plannedPace": "4:48",
+        "completedPace": "4:48",
+        "plannedCalories": 452.0,
+        "completedCalories": 452.0,
+        "plannedTSS": 77.28948974609375,
+        "completedTSS": 77.28948974609375,
+        "hrAvg": 151.0,
+        "hrMax": 166.0,
         "autoCalc": false,
         "description": "",
         "notes": "",
