@@ -493,6 +493,10 @@
         {
           "date": "2026-12-24",
           "value": 8.5
+        },
+        {
+          "date": "2026-12-25",
+          "value": 6.9
         }
       ]
     },
@@ -989,6 +993,10 @@
         {
           "date": "2026-12-24",
           "value": 79
+        },
+        {
+          "date": "2026-12-25",
+          "value": 74
         }
       ]
     },
@@ -1493,6 +1501,14 @@
         {
           "date": "2026-12-24",
           "value": 92
+        },
+        {
+          "date": "2026-12-25",
+          "value": 75
+        },
+        {
+          "date": "2026-12-26",
+          "value": 74
         }
       ]
     },
@@ -2000,7 +2016,11 @@
         },
         {
           "date": "2026-12-25",
-          "value": 84
+          "value": 78
+        },
+        {
+          "date": "2026-12-26",
+          "value": 73
         }
       ]
     }
@@ -4752,6 +4772,32 @@
         "completedTSS": 2.0836944580078125,
         "hrAvg": 84.0,
         "hrMax": 95.0,
+        "autoCalc": false,
+        "description": "",
+        "notes": "",
+        "comments": "",
+        "tags": "garmin-sync",
+        "equipment": ""
+      }
+    ],
+    "2026-12-26": [
+      {
+        "id": "garmin-25509818858",
+        "sport": "run",
+        "title": "East Hertfordshire Running",
+        "duration": "0:28:28",
+        "plannedDuration": "0:28:28",
+        "completedDuration": "0:28:28",
+        "plannedDistance": 5.01,
+        "completedDistance": 5.01,
+        "plannedPace": "5:41",
+        "completedPace": "5:41",
+        "plannedCalories": 379.0,
+        "completedCalories": 379.0,
+        "plannedTSS": 39.968902587890625,
+        "completedTSS": 39.968902587890625,
+        "hrAvg": 133.0,
+        "hrMax": 147.0,
         "autoCalc": false,
         "description": "",
         "notes": "",
