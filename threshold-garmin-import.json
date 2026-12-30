@@ -509,6 +509,10 @@
         {
           "date": "2026-12-29",
           "value": 7.6
+        },
+        {
+          "date": "2026-12-30",
+          "value": 8.7
         }
       ]
     },
@@ -1021,6 +1025,10 @@
         {
           "date": "2026-12-29",
           "value": 55
+        },
+        {
+          "date": "2026-12-30",
+          "value": 88
         }
       ]
     },
@@ -2068,7 +2076,11 @@
         },
         {
           "date": "2026-12-29",
-          "value": 66
+          "value": 59
+        },
+        {
+          "date": "2026-12-30",
+          "value": 84
         }
       ]
     }
@@ -4872,6 +4884,32 @@
         "completedTSS": 78.93319702148438,
         "hrAvg": 133.0,
         "hrMax": 167.0,
+        "autoCalc": false,
+        "description": "",
+        "notes": "",
+        "comments": "",
+        "tags": "garmin-sync",
+        "equipment": ""
+      }
+    ],
+    "2026-12-29": [
+      {
+        "id": "garmin-25545039043",
+        "sport": "run",
+        "title": "Uttlesford Running",
+        "duration": "0:41:42",
+        "plannedDuration": "0:41:42",
+        "completedDuration": "0:41:42",
+        "plannedDistance": 7.0,
+        "completedDistance": 7.0,
+        "plannedPace": "5:57",
+        "completedPace": "5:57",
+        "plannedCalories": 484.0,
+        "completedCalories": 484.0,
+        "plannedTSS": 34.373565673828125,
+        "completedTSS": 34.373565673828125,
+        "hrAvg": 115.0,
+        "hrMax": 140.0,
         "autoCalc": false,
         "description": "",
         "notes": "",
